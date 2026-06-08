@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "active_project_id": "proj_launch",
+  "projects": [
+    {
+      "id": "proj_launch",
+      "name": "产品发布",
+      "description": "一个示例发布项目，展示任务、标签、甘特图和周报。",
+      "notes": "空白记事区：记录发布窗口、风险和待确认事项。",
+      "created_at": "2026-06-08T09:00:00",
+      "updated_at": "2026-06-08T09:00:00",
+      "show_gantt": true,
+      "show_calendar": true,
+      "show_notes": true
+    },
+    {
+      "id": "proj_learning",
+      "name": "学习计划",
+      "description": "用于展示跨项目隔离。",
+      "notes": "",
+      "created_at": "2026-06-08T09:05:00",
+      "updated_at": "2026-06-08T09:05:00",
+      "show_gantt": true,
+      "show_calendar": true,
+      "show_notes": true
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task_release_notes",
+      "project_id": "proj_launch",
+      "name": "完成发布说明",
+      "description": "整理新功能、迁移提示、已知问题和回滚方案。",
+      "priority": "high",
+      "due_date": "2026-06-12",
+      "tags": ["docs", "release"],
+      "estimated_hours": 5.0,
+      "allocated_hours": 5.5,
+      "actual_hours": null,
+      "status": "in_progress",
+      "created_at": "2026-06-08T09:10:00",
+      "updated_at": "2026-06-08T09:10:00",
+      "started_at": "2026-06-08T10:00:00",
+      "completed_at": null,
+      "notes": ""
+    },
+    {
+      "id": "task_smoke_test",
+      "project_id": "proj_launch",
+      "name": "执行冒烟测试",
+      "description": "覆盖登录、核心创建流程、导出与回滚验证。",
+      "priority": "urgent",
+      "due_date": "2026-06-10",
+      "tags": ["qa", "release"],
+      "estimated_hours": 7.5,
+      "allocated_hours": 8.0,
+      "actual_hours": null,
+      "status": "todo",
+      "created_at": "2026-06-08T09:15:00",
+      "updated_at": "2026-06-08T09:15:00",
+      "started_at": null,
+      "completed_at": null,
+      "notes": ""
+    },
+    {
+      "id": "task_read_docs",
+      "project_id": "proj_learning",
+      "name": "阅读 pandas 分组统计文档",
+      "description": "理解 groupby、agg 与缺失值处理。",
+      "priority": "medium",
+      "due_date": "2026-06-15",
+      "tags": ["study", "python"],
+      "estimated_hours": 3.5,
+      "allocated_hours": 4.0,
+      "actual_hours": 3.0,
+      "status": "done",
+      "created_at": "2026-06-08T09:20:00",
+      "updated_at": "2026-06-08T09:20:00",
+      "started_at": "2026-06-08T13:00:00",
+      "completed_at": "2026-06-08T16:00:00",
+      "notes": "已完成示例练习。"
+    }
+  ],
+  "reflections": [
+    {
+      "id": "refl_launch_20260608",
+      "project_id": "proj_launch",
+      "date": "2026-06-08",
+      "completed_task_ids": [],
+      "summary": "梳理发布任务并完成初始排期。",
+      "reasons": "先处理风险最高的发布说明和冒烟测试。",
+      "blockers": "等待最终发布时间确认。",
+      "created_at": "2026-06-08T18:00:00"
+    }
+  ],
+  "report_history": {}
+}
